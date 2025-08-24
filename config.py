@@ -1,0 +1,8 @@
+
+DATABASE = 'database.db'
+TOKEN = 'YOUR_BOT_TOKEN_HERE'
+
+MAP_WIDTH = 800
+MAP_HEIGHT = 600
+ZOOM_LEVEL = 10
+MAP_STYLE = 'streets-v11'  
